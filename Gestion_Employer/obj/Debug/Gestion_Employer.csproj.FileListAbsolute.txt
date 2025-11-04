@@ -1,0 +1,15 @@
+C:\Users\Amine\Desktop\S7\.net&c#\Gestion_Employer\Gestion_Employer\obj\Debug\Gestion_Employer.csproj.AssemblyReference.cache
+C:\Users\Amine\Desktop\S7\.net&c#\Gestion_Employer\Gestion_Employer\obj\Debug\Gestion_Employer.Ajouter.resources
+C:\Users\Amine\Desktop\S7\.net&c#\Gestion_Employer\Gestion_Employer\obj\Debug\Gestion_Employer.Connexion.resources
+C:\Users\Amine\Desktop\S7\.net&c#\Gestion_Employer\Gestion_Employer\obj\Debug\Gestion_Employer.Form1.resources
+C:\Users\Amine\Desktop\S7\.net&c#\Gestion_Employer\Gestion_Employer\obj\Debug\Gestion_Employer.Properties.Resources.resources
+C:\Users\Amine\Desktop\S7\.net&c#\Gestion_Employer\Gestion_Employer\obj\Debug\Gestion_Employer.csproj.GenerateResource.cache
+C:\Users\Amine\Desktop\S7\.net&c#\Gestion_Employer\Gestion_Employer\obj\Debug\Gestion_Employer.csproj.CoreCompileInputs.cache
+C:\Users\Amine\Desktop\S7\.net&c#\Gestion_Employer\Gestion_Employer\bin\Debug\Gestion_Employer.exe.config
+C:\Users\Amine\Desktop\S7\.net&c#\Gestion_Employer\Gestion_Employer\bin\Debug\Gestion_Employer.exe
+C:\Users\Amine\Desktop\S7\.net&c#\Gestion_Employer\Gestion_Employer\bin\Debug\Gestion_Employer.pdb
+C:\Users\Amine\Desktop\S7\.net&c#\Gestion_Employer\Gestion_Employer\obj\Debug\Gestion_Employer.exe
+C:\Users\Amine\Desktop\S7\.net&c#\Gestion_Employer\Gestion_Employer\obj\Debug\Gestion_Employer.pdb
+C:\Users\Amine\Desktop\S7\.net&c#\Gestion_Employer\Gestion_Employer\obj\Debug\Gestion_Employer.exe.config
+C:\Users\Amine\Desktop\S7\.net&c#\Gestion_Employer\Gestion_Employer\obj\Debug\Gestion_Employer.Suprimer.resources
+C:\Users\Amine\Desktop\S7\.net&c#\Gestion_Employer\Gestion_Employer\obj\Debug\Gestion_Employer.Rechercher.resources
